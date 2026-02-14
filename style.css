@@ -1,0 +1,42 @@
+*{
+margin: 0px;
+padding: 0px;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-rows: 10% 80% 10%;
+}
+.header{
+    background-color: blue;
+    grid-column-start: 1;
+        grid-column-end: 3;
+
+}
+.sidebar{
+    background-color: green;
+    overflow-y: auto;
+    display: block;
+}
+.main{
+    background-color: pink;
+}
+.footer{
+    background-color: gray;
+        grid-column-start: 1;
+        grid-column-end: 3;
+
+}
+@media screen and (max-width){
+    .sidebar{
+        position: absolute;
+        width: 200px;
+        height: 100vh;
+    }
+    .container{
+        grid-template-columns: 100%;
+    }
+}
